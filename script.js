@@ -120,14 +120,14 @@ function changeSlide(offset) {
 }
 
 function typeLetter() {
-  const message = `My sweetest love,
-
-This page is a tiny celebration of everything that makes you amazing. Your smile lights up every day, your laugh is the song I want to hear forever, and your heart is the home where I feel happiest.
-
-Happy birthday. May today be as bright and beautiful as you are. I love you more than words can hold.
-
-Forever yours,
-Always.`;
+  const message = `Haffy Haffy Birthday Sudu nonaaaaa.......
+  Suduuge siyaluma pathum itu wena , nirogimath anagathayak labena subama suba upandinayak wewaaaaaa.
+  Dn itin mata wadaa wayasai thamaa. e unata kella wge fit eke inna ona, Adarei mage sudu nonata godaariyak.
+  Hamadaamath api aadaren sathutin imu manika. 
+  Me ape adare ekka api samarana palaweni upandine ne, thawa godaaaak issarahata api me wge 
+  ekatama aadaren samaramu mage suutiyoooo.....
+  
+  Aadalei godaaariyak mage sosa malata....`;
   let index = 0;
   letterText.textContent = '';
   letterCard.classList.remove('hidden');
